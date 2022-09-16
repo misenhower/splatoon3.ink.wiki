@@ -19,3 +19,13 @@ The following data URLs are available. (Note that these can all be accessed via 
 * **EU:** Europe
 * **JP:** Japan
 * **AP:** Hong Kong, South Korea (Asia/Pacific)
+
+## Policies
+
+* **Credit:** If you're building something public-facing (like a website, bot, app, etc.), I ask that you include a link or note somewhere in your project crediting [Splatoon3.ink](https://splatoon3.ink) as your data source.
+* **Caching:** Data is only updated once per hour, so try to avoid retrieving it more frequently than that. Caching is encouraged.
+* **User Agent:** Consider setting a `User-Agent` string when sending requests. If your bot or app starts doing something weird, this makes it easier for me to contact you to let you know so I don't have to block it.
+* **Free of Charge:** Any product or service that uses data from Splatoon3.ink should be made available free of charge. (Accepting donations is OK as long as they're optional.)
+
+These terms may change at any time.
+If you have any questions please feel free to contact me.
