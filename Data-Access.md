@@ -1,5 +1,9 @@
 Please feel free to use data from Splatoon3.ink to power your own sites/bots/apps/etc.! There are just a few policies I'd ask you to follow at the bottom of the page.
 
+If you build something cool with this data, please send me a link!
+You can reach me on [Twitter](https://twitter.com/splatoon3ink) or via [email](mailto:matt@isenhower.com).
+I love seeing all the interesting things people build!! 😃 
+
 ## URLs
 
 The following data URLs are available. (Note that these can all be accessed via simple `GET` requests.)
