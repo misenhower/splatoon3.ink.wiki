@@ -24,6 +24,27 @@ The following data URLs are available. (Note that these can all be accessed via 
 * **JP:** Japan
 * **AP:** Hong Kong, South Korea (Asia/Pacific)
 
+### Locales
+
+Locale-specific strings are available at separate URLs for the following languages:
+
+* [`de-DE` Deutsch](https://splatoon3.ink/data/locale/de-DE.json)
+* [`en-US` English (US)](https://splatoon3.ink/data/locale/en-US.json)
+* [`en-GB` English (GB)](https://splatoon3.ink/data/locale/en-GB.json)
+* [`es-ES` Español (ES)](https://splatoon3.ink/data/locale/es-ES.json)
+* [`es-MX` Español (MX)](https://splatoon3.ink/data/locale/es-MX.json)
+* [`fr-FR` Français (FR)](https://splatoon3.ink/data/locale/fr-FR.json)
+* [`fr-CA` Français (CA)](https://splatoon3.ink/data/locale/fr-CA.json)
+* [`it-IT` Italiano](https://splatoon3.ink/data/locale/it-IT.json)
+* [`ja-JP` 日本語](https://splatoon3.ink/data/locale/ja-JP.json)
+* [`ko-KR` 한국어](https://splatoon3.ink/data/locale/ko-KR.json)
+* [`nl-NL` Nederlands](https://splatoon3.ink/data/locale/nl-NL.json)
+* [`ru-RU` Русский](https://splatoon3.ink/data/locale/ru-RU.json)
+* [`zh-CN` 中文(简体)](https://splatoon3.ink/data/locale/zh-CN.json)
+* [`zh-TW` 中文(台灣)](https://splatoon3.ink/data/locale/zh-TW.json)
+
+You should use either `id` or `__splatoon3ink_id` (depending on what's available) to find the translation for each object.
+
 ## Policies
 
 * **Credit:** If you're building something public-facing (like a website, bot, app, etc.), I ask that you include a link or note somewhere in your project crediting [Splatoon3.ink](https://splatoon3.ink) as your data source.
