@@ -45,6 +45,17 @@ Locale-specific strings are available at separate URLs for the following languag
 
 You should use either `id` or `__splatoon3ink_id` (depending on what's available) to find the translation for each object.
 
+### X-Rank Data
+
+There are two X-Rank divisions: Tentatek (Atlantic) and Takoroka (Pacific).
+(See [Inkipedia](https://splatoonwiki.org/wiki/X_Battle#Description) for more information.)
+
+* **Tentatek:** [`https://splatoon3.ink/data/xrank/xrank.tentatek.json`](https://splatoon3.ink/data/xrank/xrank.tentatek.json)
+* **Takoroka:** [`https://splatoon3.ink/data/xrank/xrank.takoroka.json`](https://splatoon3.ink/data/xrank/xrank.takoroka.json)
+
+Each season's leaderboard and weapon ranking data can be accessed using URLs based on the season's `__splatoon3ink_id` (e.g., `a-2` or `p-2`).
+Check out the X-Rank data directory at [`https://splatoon3.ink/data/xrank/`](https://splatoon3.ink/data/xrank/) to see the URL formats for detailed season data.
+
 ## Policies
 
 * **Credit:** If you're building something public-facing (like a website, bot, app, etc.), I ask that you include a link or note somewhere in your project crediting [Splatoon3.ink](https://splatoon3.ink) as your data source.
