@@ -8,13 +8,13 @@ I love seeing all the interesting things people build!! 😃
 
 The following data URLs are available. (Note that these can all be accessed via simple `GET` requests.)
 
-* **Schedules:** [`https://splatoon3.ink/data/schedules.json`](https://splatoon3.ink/data/schedules.json)
+* **Schedules:** [`https://assets.splatoon3.ink/data/schedules.json`](https://assets.splatoon3.ink/data/schedules.json)
 <br>Includes all Regular, Anarchy, and Salmon Run schedules.
-* **SplatNet Gear:** [`https://splatoon3.ink/data/gear.json`](https://splatoon3.ink/data/gear.json)
+* **SplatNet Gear:** [`https://assets.splatoon3.ink/data/gear.json`](https://assets.splatoon3.ink/data/gear.json)
 <br>All the gear currently available on SplatNet, including the daily drop.
-* **Co-Op:** [`https://splatoon3.ink/data/coop.json`](https://splatoon3.ink/data/coop.json)
+* **Co-Op:** [`https://assets.splatoon3.ink/data/coop.json`](https://assets.splatoon3.ink/data/coop.json)
 <br>The current month's Salmon Run reward gear.
-* **Splatfests:** [`https://splatoon3.ink/data/festivals.json`](https://splatoon3.ink/data/festivals.json)
+* **Splatfests:** [`https://assets.splatoon3.ink/data/festivals.json`](https://assets.splatoon3.ink/data/festivals.json)
 <br>Splatfest history across all regions.
 
 ### Region codes
@@ -28,20 +28,20 @@ The following data URLs are available. (Note that these can all be accessed via 
 
 Locale-specific strings are available at separate URLs for the following languages:
 
-* [`de-DE` Deutsch](https://splatoon3.ink/data/locale/de-DE.json)
-* [`en-US` English (US)](https://splatoon3.ink/data/locale/en-US.json)
-* [`en-GB` English (GB)](https://splatoon3.ink/data/locale/en-GB.json)
-* [`es-ES` Español (ES)](https://splatoon3.ink/data/locale/es-ES.json)
-* [`es-MX` Español (MX)](https://splatoon3.ink/data/locale/es-MX.json)
-* [`fr-FR` Français (FR)](https://splatoon3.ink/data/locale/fr-FR.json)
-* [`fr-CA` Français (CA)](https://splatoon3.ink/data/locale/fr-CA.json)
-* [`it-IT` Italiano](https://splatoon3.ink/data/locale/it-IT.json)
-* [`ja-JP` 日本語](https://splatoon3.ink/data/locale/ja-JP.json)
-* [`ko-KR` 한국어](https://splatoon3.ink/data/locale/ko-KR.json)
-* [`nl-NL` Nederlands](https://splatoon3.ink/data/locale/nl-NL.json)
-* [`ru-RU` Русский](https://splatoon3.ink/data/locale/ru-RU.json)
-* [`zh-CN` 中文(简体)](https://splatoon3.ink/data/locale/zh-CN.json)
-* [`zh-TW` 中文(台灣)](https://splatoon3.ink/data/locale/zh-TW.json)
+* [`de-DE` Deutsch](https://assets.splatoon3.ink/data/locale/de-DE.json)
+* [`en-US` English (US)](https://assets.splatoon3.ink/data/locale/en-US.json)
+* [`en-GB` English (GB)](https://assets.splatoon3.ink/data/locale/en-GB.json)
+* [`es-ES` Español (ES)](https://assets.splatoon3.ink/data/locale/es-ES.json)
+* [`es-MX` Español (MX)](https://assets.splatoon3.ink/data/locale/es-MX.json)
+* [`fr-FR` Français (FR)](https://assets.splatoon3.ink/data/locale/fr-FR.json)
+* [`fr-CA` Français (CA)](https://assets.splatoon3.ink/data/locale/fr-CA.json)
+* [`it-IT` Italiano](https://assets.splatoon3.ink/data/locale/it-IT.json)
+* [`ja-JP` 日本語](https://assets.splatoon3.ink/data/locale/ja-JP.json)
+* [`ko-KR` 한국어](https://assets.splatoon3.ink/data/locale/ko-KR.json)
+* [`nl-NL` Nederlands](https://assets.splatoon3.ink/data/locale/nl-NL.json)
+* [`ru-RU` Русский](https://assets.splatoon3.ink/data/locale/ru-RU.json)
+* [`zh-CN` 中文(简体)](https://assets.splatoon3.ink/data/locale/zh-CN.json)
+* [`zh-TW` 中文(台灣)](https://assets.splatoon3.ink/data/locale/zh-TW.json)
 
 You should use either `id` or `__splatoon3ink_id` (depending on what's available) to find the translation for each object.
 
@@ -50,11 +50,11 @@ You should use either `id` or `__splatoon3ink_id` (depending on what's available
 There are two X-Rank divisions: Tentatek (Atlantic) and Takoroka (Pacific).
 (See [Inkipedia](https://splatoonwiki.org/wiki/X_Battle#Description) for more information.)
 
-* **Tentatek:** [`https://splatoon3.ink/data/xrank/xrank.tentatek.json`](https://splatoon3.ink/data/xrank/xrank.tentatek.json)
-* **Takoroka:** [`https://splatoon3.ink/data/xrank/xrank.takoroka.json`](https://splatoon3.ink/data/xrank/xrank.takoroka.json)
+* **Tentatek:** [`https://assets.splatoon3.ink/data/xrank/xrank.tentatek.json`](https://assets.splatoon3.ink/data/xrank/xrank.tentatek.json)
+* **Takoroka:** [`https://assets.splatoon3.ink/data/xrank/xrank.takoroka.json`](https://assets.splatoon3.ink/data/xrank/xrank.takoroka.json)
 
 Each season's leaderboard and weapon ranking data can be accessed using URLs based on the season's `__splatoon3ink_id` (e.g., `a-2` or `p-2`).
-Check out the X-Rank data directory at [`https://splatoon3.ink/data/xrank/`](https://splatoon3.ink/data/xrank/) to see the URL formats for detailed season data.
+Check out the X-Rank data directory at [`https://assets.splatoon3.ink/data/xrank/`](https://assets.splatoon3.ink/data/xrank/) to see the URL formats for detailed season data.
 
 ## Policies
 
